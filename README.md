@@ -13,7 +13,7 @@
 [![Ads](https://img.shields.io/badge/Ads%20%26%20Tracking-Zero-16a34a?style=flat-square)](#privacy--security)
 
 > This repository hosts official signed APK releases, verification hashes, changelog, and community issue tracking for **MxDown**.  
-> [Official Website (EN)](https://mxdown.cc/) · [中文官网](https://mxdown.cc/zh/) · [Supported Sites](https://mxdown.cc/supported-sites/) · [Privacy Policy](https://mxdown.cc/privacy/) · [Changelog](CHANGELOG.md)
+> [English](https://mxdown.cc/) · [中文](https://mxdown.cc/zh/) · [Español](https://mxdown.cc/es/) · [Português](https://mxdown.cc/pt/) · [Bahasa Indonesia](https://mxdown.cc/id/) · [Supported Sites](https://mxdown.cc/supported-sites/) · [Changelog](CHANGELOG.md)
 
 ---
 

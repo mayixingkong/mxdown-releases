@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.0.2 (build 4) — 2026-12-02
+
+**Requirements**: Android 7.0+ (`arm64-v8a` / `x86_64`) · **Zero ads, zero tracking, zero broad storage permissions.**
+
+### What's New
+- Added full **Spanish (`es`)**, **Brazilian Portuguese (`pt`)**, and **Indonesian (`id`)** UI translations (438 strings & 11 plural rules each) alongside English and Chinese
+- Updated Android 13+ per-app language selector (`locales_config.xml`) to offer English, Chinese, Spanish, Portuguese, and Indonesian
+
+### Verification
+- **Package ID**: `cc.mxdown.play.full`
+- **File size**: `82.7 MB` (`86,696,189` bytes)
+- **APK SHA-256**: `ba7db0cc5cb07c91fe6ea62373afc4d98bf02d17d8335219d5dafe9df2ab1fea`
+- **Signing Cert SHA-256**: `3c7ab2e075ee4a0e332a9a9b385877317589eed90b5f909e4e7ef1aa492a36fd`
+- **VirusTotal**: https://www.virustotal.com/gui/file/ba7db0cc5cb07c91fe6ea62373afc4d98bf02d17d8335219d5dafe9df2ab1fea
+- **Official website**: https://mxdown.cc/
+
+---
+
 ## v1.0.1 (build 3) — 2026-11-17
 
 **Requirements**: Android 7.0+ (`arm64-v8a` / `x86_64`) · **Zero ads, zero tracking, zero broad storage permissions.**

@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.0.3 (build 5) — 2026-12-03
+
+**Requirements**: Android 7.0+ (`arm64-v8a` / `x86_64`) · **Zero ads, zero tracking, zero broad storage permissions.**
+
+### What's New
+- **Upgraded bundled `yt-dlp` to `2026.11.23`** — Includes the latest YouTube player client fixes (`tv` default JS variant, temporary STS workaround, `ios_producer` client)
+- **Expanded search engines + Custom search engine** — Added **YouTube**, **Yandex**, **Brave Search**, **Startpage**, **Yahoo**, **Sogou**, and **Custom (`%s` URL template)** with domain subtitles in Settings
+- **Refreshed home shortcuts with bundled high-res brand icons** — Replaced legacy shortcuts with the most popular supported video/social platforms (locale-aware defaults for Chinese & global users), using crisp offline icons with zero network calls on the home screen
+- **Leaner APK & cleaner manifest** — Removed residual AdMob/WorkManager/Room dependencies (~1.6 MB smaller APK, faster cold start) and stripped transitive `WRITE_EXTERNAL_STORAGE` / `READ_EXTERNAL_STORAGE` declarations
+- **Download engine, browser & player stability** — Streaming HLS/DASH segment writes (removes 64 MB segment memory cap), hardened redirect/cookie & WebView origin checks, RecyclerView migration for **My Files**, **Completed Downloads**, and the **Player Queue**, plus Edge-to-Edge & back-to-exit-fullscreen fixes in the built-in player
+
+### Verification
+- **Package ID**: `cc.mxdown.play.full`
+- **File size**: `81.1 MB` (`85,007,624` bytes)
+- **APK SHA-256**: `e4af3c6444b54d0f5454de88d6fce60babf07c892c27d6f9dc5c5f28c73ae6e2`
+- **Signing Cert SHA-256**: `3c7ab2e075ee4a0e332a9a9b385877317589eed90b5f909e4e7ef1aa492a36fd`
+- **VirusTotal**: https://www.virustotal.com/gui/file/e4af3c6444b54d0f5454de88d6fce60babf07c892c27d6f9dc5c5f28c73ae6e2
+- **Official website**: https://mxdown.cc/
+
+---
+
 ## v1.0.2 (build 4) — 2026-12-02
 
 **Requirements**: Android 7.0+ (`arm64-v8a` / `x86_64`) · **Zero ads, zero tracking, zero broad storage permissions.**

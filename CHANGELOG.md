@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.0.6 (build 8) — 2026-12-14
+
+**Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**
+
+### What's New
+- **37% Smaller APK (`82.4 MB → 51.3 MB`)** — Release builds now ship `arm64-v8a`-only native libraries with Android resource shrinking and 15-locale resource filtering enabled
+- **Upgraded `yt-dlp` to `2026.12.12` & Faster Multi-Site Extraction** — Automatic single-video detection across 1,300+ yt-dlp extractors, HTTPS Keep-Alive pooling, YouTube bot-wall WebView `player_response` + PO token fallback, fast JS-less `ios_producer` fallback for Made-for-Kids videos, and smarter background prefetching
+- **Faster Downloads & Fixed Pause/Resume (YouTube & Bilibili)** — Capped HTTP Range chunks below 10 MiB to bypass YouTube `googlevideo` throttling; switched range probing to `bytes=0-0` so CDNs such as Bilibili MCDN support multi-connection downloads and lossless pause/resume (including upgrading previously paused tasks in place); cleared stale mirror validators when resuming with refreshed URLs
+- **In-Player File Actions Sheet & Redesigned Material 3 Pickers** — Added a **More (`⋮`)** button directly on the video playback screen to open an in-place bottom sheet for sharing, playlist assignment, Private Vault moves, `.m4a` audio extraction, renaming, deleting, and full metadata without leaving the player; redesigned the **Add to playlist** and **Quality picker** sheets with rounded Material 3 cards, thumbnails, and badges
+- **Stability & Performance Polish** — Upgraded History & Bookmarks to `RecyclerView` + `DiffUtil`, hardened Private Vault dialog/window protection, and improved Cast, MediaStore publishing, and storage-space handling
+
+### Verification
+- **Package ID**: `cc.mxdown.play.full`
+- **File size**: `51.3 MB` (`53,810,013` bytes)
+- **APK SHA-256**: `1088d934983226656e59424d0d4168bc76161aa05ad3de6ad06ae99537e1033d`
+- **Signing Cert SHA-256**: `3c7ab2e075ee4a0e332a9a9b385877317589eed90b5f909e4e7ef1aa492a36fd`
+- **VirusTotal**: https://www.virustotal.com/gui/file/1088d934983226656e59424d0d4168bc76161aa05ad3de6ad06ae99537e1033d
+- **Official website**: https://mxdown.cc/
+
+---
+
 ## v1.0.5 (build 7) — 2026-12-08
 
 **Requirements**: Android 7.0+ (`arm64-v8a` / `x86_64`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**

@@ -8,7 +8,7 @@
 
 [![Official Website](https://img.shields.io/badge/Website-mxdown.cc-2a55f0?style=flat-square)](https://mxdown.cc/)
 [![Latest Release](https://img.shields.io/github/v/release/mayixingkong/mxdown-releases?style=flat-square&label=Download%20APK)](https://github.com/mayixingkong/mxdown-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/Android-7.0%2B%20(arm64--v8a%20%7C%20x86__64)-3ddc84?style=flat-square)](#download--verify)
+[![Platform](https://img.shields.io/badge/Android-7.0%2B%20(arm64--v8a)-3ddc84?style=flat-square)](#download--verify)
 [![Ads](https://img.shields.io/badge/Ads-Zero-16a34a?style=flat-square)](#privacy--security)
 
 > This repository hosts official signed APK releases, verification hashes, changelog, and community issue tracking for **MxDown**.  
@@ -54,7 +54,7 @@ Signing Cert SHA-256: 3c7ab2e075ee4a0e332a9a9b385877317589eed90b5f909e4e7ef1aa49
 
 Every release also publishes its exact APK SHA-256 hash and a **VirusTotal** scan link in the release notes and on [mxdown.cc](https://mxdown.cc/#install).
 
-### Why is the APK ~82 MB?
+### Why is the APK ~51 MB?
 
 MxDown bundles a complete local **FFmpegKit** muxer and local **yt-dlp** engine directly inside the APK so 4K video+audio merging, HLS/DASH remuxing, and `.m4a` audio extraction run 100% on your device — with no remote servers and no separate plugins to install.
 

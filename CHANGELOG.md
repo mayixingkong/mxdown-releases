@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.0.7 (build 9) — 2026-12-15
+
+**Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**
+
+### What's New
+- **Embedded QuickJS Fallback for Older Android & Huawei Devices** — Added an embedded QuickJS runtime as an automatic fallback whenever WebView's `JavaScriptSandbox` is unavailable or fails to bind (Android 7–10, Huawei EMUI, and older WebViews < Chromium 109), with `structuredClone` shims and dedicated stack isolation so YouTube challenge solving works reliably across more devices
+- **Import Local Folder into My Files** — Added a zero-permission **Import local folder** option (via Android Storage Access Framework, pre-positioned on `Download/MxDown`) to scan and recover existing local videos, audio, and images after reinstalling or migrating devices (localized in all 15 languages)
+- **Richer "Report this site" Diagnostics** — Reporting a page after detection or extraction failure now automatically includes full device manufacturer/brand/model, Android version + API level, and the extraction error details to speed up site fixes
+
+### Verification
+- **Package ID**: `cc.mxdown.play.full`
+- **File size**: `52.1 MB` (`54,669,034` bytes)
+- **APK SHA-256**: `3175cba045869994257574a21bf6ae9e33408cf95661d78eb795d8213a1bdc52`
+- **Signing Cert SHA-256**: `3c7ab2e075ee4a0e332a9a9b385877317589eed90b5f909e4e7ef1aa492a36fd`
+- **VirusTotal**: https://www.virustotal.com/gui/file/3175cba045869994257574a21bf6ae9e33408cf95661d78eb795d8213a1bdc52
+- **Official website**: https://mxdown.cc/
+
+---
+
 ## v1.0.6 (build 8) — 2026-12-14
 
 **Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**

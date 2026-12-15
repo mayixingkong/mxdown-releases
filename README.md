@@ -54,7 +54,7 @@ Signing Cert SHA-256: 3c7ab2e075ee4a0e332a9a9b385877317589eed90b5f909e4e7ef1aa49
 
 Every release also publishes its exact APK SHA-256 hash and a **VirusTotal** scan link in the release notes and on [mxdown.cc](https://mxdown.cc/#install).
 
-### Why is the APK ~51 MB?
+### Why is the APK ~52 MB?
 
 MxDown bundles a complete local **FFmpegKit** muxer and local **yt-dlp** engine directly inside the APK so 4K video+audio merging, HLS/DASH remuxing, and `.m4a` audio extraction run 100% on your device — with no remote servers and no separate plugins to install.
 

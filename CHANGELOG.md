@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.0.8 (build 10) — 2026-12-16
+
+**Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**
+
+### What's New
+- **Reliable DLNA Discovery & VPN-Safe Casting** — Rebuilt LAN device discovery with interface-bound active SSDP `M-SEARCH` (non-VPN Wi-Fi/Ethernet `Network` binding) and a passive SSDP `NOTIFY` multicast listener so TVs and PC DLNA receivers (such as Macast) are discovered reliably even with VPNs or firewalls active; hardened LAN proxy routing with peer-subnet IPv4 matching, bounded worker threads, and redacted Private Vault filenames in cast URLs
+- **Smart Link Extraction for Shared & Pasted Text** — Pasting or sharing mixed text containing prose, glued CJK text, full-width punctuation, emojis, or bare short-link domains (e.g. Douyin, Kuaishou, Bilibili) into the address bar now cleanly extracts and opens the link with a one-tap option to switch between multiple links or search the original text (localized in all 15 languages)
+
+### Verification
+- **Package ID**: `cc.mxdown.play.full`
+- **File size**: `52.2 MB` (`54,688,918` bytes)
+- **APK SHA-256**: `1574a4e2c187a862ea6ed851776059aa51dc99a5d0f3db09fd5977e6fbf66aef`
+- **Signing Cert SHA-256**: `3c7ab2e075ee4a0e332a9a9b385877317589eed90b5f909e4e7ef1aa492a36fd`
+- **VirusTotal**: https://www.virustotal.com/gui/file/1574a4e2c187a862ea6ed851776059aa51dc99a5d0f3db09fd5977e6fbf66aef
+- **Official website**: https://mxdown.cc/
+
+---
+
 ## v1.0.7 (build 9) — 2026-12-15
 
 **Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**

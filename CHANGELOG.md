@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.0.9 (build 11) — 2026-12-17
+
+**Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**
+
+### What's New
+- **LAN File Transfer (Wi-Fi / Hotspot)** — Added built-in LAN transfer to browse, preview, download (single file or streaming ZIP), and upload files directly from any desktop or mobile browser on the same Wi-Fi or hotspot, secured with one-time QR login, 4-digit pairing PIN, and Private Vault isolation; transfer activity cleanly tracks explicit downloads and uploads without video preview range noise
+- **Higher Download Success Rate & YouTube 403 Auto-Recovery** — Automatically switches away from blocked YouTube player clients when a download hits HTTP 403 (e.g. `c=VISIONOS` → `ios_producer` → full authenticated pass); forwards captured `Referer`/`Origin`/`Accept-Language` and same-site memory-only session `Cookie`/`Authorization` headers from yt-dlp and WebView sniffing; adds initial 403 3-tier header adaptation, `Range` probe fallback, `Retry-After` backoff, and dynamic 4→1 concurrency throttling on `429/503`
+- **Versioned Extraction & Download Diagnostics** — Added structured, privacy-respecting error codes and component version tracking across Firebase Crashlytics (non-fatal grouping by stage/cause) and Analytics while strictly excluding Debug builds, incognito sessions, Private Vault files, and sensitive URL tokens
+
+### Verification
+- **Package ID**: `cc.mxdown.play.full`
+- **File size**: `52.3 MB` (`54,806,387` bytes)
+- **APK SHA-256**: `0cf91e233bb7febb9c1800758ddd7141e1f718f433af13f5919455316710b4d6`
+- **Signing Cert SHA-256**: `3c7ab2e075ee4a0e332a9a9b385877317589eed90b5f909e4e7ef1aa492a36fd`
+- **VirusTotal**: https://www.virustotal.com/gui/file/0cf91e233bb7febb9c1800758ddd7141e1f718f433af13f5919455316710b4d6
+- **Official website**: https://mxdown.cc/
+
+---
+
 ## v1.0.8 (build 10) — 2026-12-16
 
 **Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**

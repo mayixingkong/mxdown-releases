@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.0.10 (build 12) — 2026-12-18
+
+**Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**
+
+### What's New
+- **More Reliable YouTube Extraction Across Proxy & Mobile Pages** — Automatically forwards Android's active system HTTP/SOCKS proxy to the bundled yt-dlp extractor (matching WebView and the download engine on Wi-Fi proxy and non-TUN proxy setups); adds automatic `mweb` client fallback when YouTube's TV config omits a player URL (`No player URL available`); enables live WebView `player_response` fallback on extraction errors so videos playing in the built-in browser can still be saved
+- **LAN Transfer Timeout Hardening** — Safely isolates idle client socket read timeouts (`SocketTimeoutException`) in the LAN file transfer server so browser preconnects and abrupt disconnects never interrupt the app
+- **Complete Anonymous Activation & Extraction Telemetry** — Reports cached prefetch hits for `extract_success` and adds privacy-preserving activation funnel diagnostics (`page_navigated`, `media_sheet_opened`, `download_started`) with zero browsing URLs or search queries and full opt-out / incognito / Private Vault exclusion
+
+### Verification
+- **Package ID**: `cc.mxdown.play.full`
+- **File size**: `52.3 MB` (`54,806,679` bytes)
+- **APK SHA-256**: `0d261b9333dc7e1174987f0c6dfc7575008afd5db08efc8b05bdd5ce27c819c2`
+- **Signing Cert SHA-256**: `3c7ab2e075ee4a0e332a9a9b385877317589eed90b5f909e4e7ef1aa492a36fd`
+- **VirusTotal**: https://www.virustotal.com/gui/file/0d261b9333dc7e1174987f0c6dfc7575008afd5db08efc8b05bdd5ce27c819c2
+- **Official website**: https://mxdown.cc/
+
+---
+
 ## v1.0.9 (build 11) — 2026-12-17
 
 **Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**

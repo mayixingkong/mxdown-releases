@@ -1,5 +1,25 @@
 # Changelog
 
+## v1.0.11 (build 13) — 2026-12-20
+
+**Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**
+
+### What's New
+- **Seamless YouTube 403 Auto-Recovery (Audio & Video)** — Fixes pure-audio (M4A) downloads failing on YouTube HTTP 403 by refreshing audio-only tasks and automatically switching away from blocked player clients (including recovering previously saved tasks); preserves 2K/4K resolution via WebView/full-pass recovery, supports mid-download cross-mode (`MERGE → HLS`) fallback, adds graded client cooldown tracking (auto-reset on network changes) with page cache writeback, and fast-fails non-retryable YouTube GVS 403 responses for instant client switching
+- **Network Drop & Switch Auto-Resume** — Detects offline states and Wi-Fi ↔ 5G / VPN transitions during active downloads, cleanly suspending tasks into a localized **Waiting for network** state (all 15 languages) after a short grace window and silently resuming once connectivity returns, while retrying brief network switches in place without aborting progress
+- **Hardened HLS, FFmpeg Remux & Storage Publishing** — Adds automatic HLS playlist self-refresh (preserving completed segments), `4 → 1` concurrency throttling on `429/503`, and `#EXT-X-PLAYLIST-TYPE:VOD` recognition; introduces a 3-stage FFmpeg remux fallback (`+genpts` → AAC MP4 → lossless MKV) for non-standard streams; adds multi-stage `MediaStore` public folder fallbacks, HTTP `416` stale-resume self-healing, and HTTP `401` expired-link refresh
+- **Faster Video Detection, Extraction & Casting** — Opens the media sheet immediately (`0ms`) on non-YouTube pages whenever page rules or network sniffing already found playable streams (with a one-tap **Deep extract** button in the sheet footer for full yt-dlp parsing); preserves `Referer`/`Origin`/`Accept-Language`/`Cookie`/`Authorization` headers through compact yt-dlp metadata, speeds up unauthenticated YouTube bot-wall handling and extractor timeouts, decouples support checks from the extraction lock, skips redundant media probes on complete metadata, and forwards headers with 403 fallback profiles during remote TV casting
+
+### Verification
+- **Package ID**: `cc.mxdown.play.full`
+- **File size**: `52.3 MB` (`54,827,743` bytes)
+- **APK SHA-256**: `813dac926703159452df8417212744cf82105fc75acd3ee35b6b13e60ae52cca`
+- **Signing Cert SHA-256**: `3c7ab2e075ee4a0e332a9a9b385877317589eed90b5f909e4e7ef1aa492a36fd`
+- **VirusTotal**: https://www.virustotal.com/gui/file/813dac926703159452df8417212744cf82105fc75acd3ee35b6b13e60ae52cca
+- **Official website**: https://mxdown.cc/
+
+---
+
 ## v1.0.10 (build 12) — 2026-12-18
 
 **Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**

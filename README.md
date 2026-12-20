@@ -8,11 +8,12 @@
 
 [![Official Website](https://img.shields.io/badge/Website-mxdown.cc-2a55f0?style=flat-square)](https://mxdown.cc/)
 [![Latest Release](https://img.shields.io/github/v/release/mayixingkong/mxdown-releases?style=flat-square&label=Download%20APK)](https://github.com/mayixingkong/mxdown-releases/releases/latest)
+[![APKPure](https://img.shields.io/badge/APKPure-Official-24cd77?style=flat-square)](https://apkpure.com/p/cc.mxdown.play.full)
 [![Platform](https://img.shields.io/badge/Android-7.0%2B%20(arm64--v8a)-3ddc84?style=flat-square)](#download--verify)
 [![Ads](https://img.shields.io/badge/Ads-Zero-16a34a?style=flat-square)](#privacy--security)
 
-> This repository hosts official signed APK releases, verification hashes, changelog, and community issue tracking for **MxDown**.  
-> [English](https://mxdown.cc/) · [繁體中文](https://mxdown.cc/zh-tw/) · [日本語](https://mxdown.cc/ja/) · [한국어](https://mxdown.cc/ko/) · [Español](https://mxdown.cc/es/) · [Português](https://mxdown.cc/pt/) · [Français](https://mxdown.cc/fr/) · [Deutsch](https://mxdown.cc/de/) · [Русский](https://mxdown.cc/ru/) · [Indonesia](https://mxdown.cc/id/) · [Tiếng Việt](https://mxdown.cc/vi/) · [ไทย](https://mxdown.cc/th/) · [हिन्दी](https://mxdown.cc/hi/) · [Türkçe](https://mxdown.cc/tr/) · [Supported Sites](https://mxdown.cc/supported-sites/) · [Changelog](CHANGELOG.md)
+> **License & Distribution Note**: MxDown (`cc.mxdown.play.full`) is **closed-source freeware** — 100% free and ad-free, running locally on your device using open-source engines (`yt-dlp`, `FFmpegKit`, and `Media3`). This public repository hosts official signed APK releases, verification hashes, changelog, Obtainium update tracking, and community issue tracking.  
+> [English](https://mxdown.cc/) · [繁體中文](https://mxdown.cc/zh-tw/) · [日本語](https://mxdown.cc/ja/) · [한국어](https://mxdown.cc/ko/) · [Español](https://mxdown.cc/es/) · [Português](https://mxdown.cc/pt/) · [Français](https://mxdown.cc/fr/) · [Deutsch](https://mxdown.cc/de/) · [Русский](https://mxdown.cc/ru/) · [Indonesia](https://mxdown.cc/id/) · [Tiếng Việt](https://mxdown.cc/vi/) · [ไทย](https://mxdown.cc/th/) · [हिन्दी](https://mxdown.cc/hi/) · [Türkçe](https://mxdown.cc/tr/) · [Supported Sites](https://mxdown.cc/supported-sites/) · [Tutorials](https://mxdown.cc/tutorials/) · [Changelog](CHANGELOG.md)
 
 ---
 
@@ -41,6 +42,7 @@
 |---|---|
 | Official Website (Direct CDN) | https://mxdown.cc/ |
 | GitHub Releases | [Latest APK Release](https://github.com/mayixingkong/mxdown-releases/releases/latest) |
+| APKPure (Official Listing) | https://apkpure.com/p/cc.mxdown.play.full |
 | Obtainium (Auto-Updates) | Add `https://github.com/mayixingkong/mxdown-releases` in [Obtainium](https://obtainium.imranr.dev/) |
 
 ### Signing Certificate Verification

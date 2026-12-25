@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.0.12 (build 14) — 2026-12-25
+
+**Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**
+
+### What's New
+- **Fixed Landscape Fullscreen Exit Crash** — Prevents an `IllegalArgumentException` in the built-in player (`PlayerActivity.applyStageHeight`) when exiting fullscreen or pressing Back on vertical/square videos during landscape-to-portrait transitions
+- **Reliable Saving for `#`-Prefixed & Collision-Prone Filenames** — Strips leading `#` characters during filename sanitization and extends 3-stage `MediaStore` fallback recovery to the final `IS_PENDING = 0` commit step so completed downloads are never lost to ROM `Failed to build unique file` errors
+- **Multi-Host HLS 403 Header Negotiation & Hex AES-128 Keys** — Tracks adaptive 403 `Referer`/`Origin` fallback profiles independently per CDN host (so cross-domain HLS/DASH segments negotiate headers even after the playlist host succeeded), and adds support for whitespace-padded and 32-char ASCII hex-encoded HLS `AES-128` keys
+- **Cleaner Deep Extraction & Diagnostics** — Hides redundant manual **Try deep extraction** prompts on social feed root homepages and unsupported DRM music hosts, properly classifies preflight storage-full errors as `out_of_space`, and filters expected environment failures out of Crashlytics non-fatals while keeping full Analytics reporting
+
+### Verification
+- **Package ID**: `cc.mxdown.play.full`
+- **File size**: `52.3 MB` (`54,827,743` bytes)
+- **APK SHA-256**: `f20a8e98cec2c1060459d83483a46f85a0b2acc642c02e38a8845c3f46e2d5d1`
+- **Signing Cert SHA-256**: `3c7ab2e075ee4a0e332a9a9b385877317589eed90b5f909e4e7ef1aa492a36fd`
+- **VirusTotal**: https://www.virustotal.com/gui/file/f20a8e98cec2c1060459d83483a46f85a0b2acc642c02e38a8845c3f46e2d5d1
+- **Official website**: https://mxdown.cc/
+- **APKPure**: https://apkpure.com/p/cc.mxdown.play.full
+
+---
+
 ## v1.0.11 (build 13) — 2026-12-20
 
 **Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**

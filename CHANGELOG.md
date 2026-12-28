@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.0.13 (build 15) — 2026-12-28
+
+**Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**
+
+### What's New
+- **Cross-Origin Nested Iframe & Embedded Video Detection** — Unwraps multi-layer cross-origin video players (such as Yandex Video Search previews embedding VK/YouTube/Dailymotion/Bilibili, Embedly wrappers, and Cryprox-obfuscated preview pages) via config-driven `embedRules`, sub-frame self-reporting, silent background prefetching, cross-site API promotion, and accurate sub-frame/embed thumbnail matching
+- **Lossless Pause & Range Resume for DASH/HLS** — Routes single-file on-demand DASH streams through multi-part HTTP Range downloads with exact total size and percentage progress, preserves unencrypted partial `.seg.tmp` segments across pauses for Range resume on multi-segment HLS/DASH, fixes concurrent byte-counter races, and persists `http.json` cleanly when pausing sequential downloads
+- **Merging/Saving Phases & Faster 100% Finalization** — Shows localized **Merging…** and **Saving…** states (all 15 languages) in the download list, detail view, and foreground notification while immediately clearing download speed at 100%; removes the redundant `-movflags +faststart` full-file rewrite pass during FFmpeg remuxing and uses chunked `FileChannel.transferTo` when saving to `MediaStore`
+- **Extraction Speed & Diagnostics Polish** — Skips redundant VK secondary manifests during yt-dlp extraction, maps YouTube `c=TVHTML5` and `c=WEB_EMBEDDED_PLAYER` 403 tags back to `tv_samsung`/`tv_downgraded`/`web_embedded` for cleaner client switching, and cleanly classifies Cloudflare anti-bot challenges in extraction diagnostics
+
+### Verification
+- **Package ID**: `cc.mxdown.play.full`
+- **File size**: `52.3 MB` (`54,850,963` bytes)
+- **APK SHA-256**: `a54081354034fb6515d1797477ff3b30267ab6ad69132cc3608e1ab2c8ca4004`
+- **Signing Cert SHA-256**: `3c7ab2e075ee4a0e332a9a9b385877317589eed90b5f909e4e7ef1aa492a36fd`
+- **VirusTotal**: https://www.virustotal.com/gui/file/a54081354034fb6515d1797477ff3b30267ab6ad69132cc3608e1ab2c8ca4004
+- **Official website**: https://mxdown.cc/
+- **APKPure**: https://apkpure.com/p/cc.mxdown.play.full
+
+---
+
 ## v1.0.12 (build 14) — 2026-12-25
 
 **Requirements**: Android 7.0+ (`arm64-v8a`) · **Zero ads, zero broad storage permissions, optional diagnostics opt-out in Settings.**
